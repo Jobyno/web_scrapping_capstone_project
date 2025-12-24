@@ -65,5 +65,7 @@ df = pd.DataFrame({
     'phone': company_phones
 })
 
+
 df.to_csv('taxis_info.csv', index=False)
 print(f"Successful: {len(df)} rows scraped")
+
